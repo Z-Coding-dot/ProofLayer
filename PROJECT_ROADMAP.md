@@ -271,7 +271,7 @@ Do not judge a competitor only from its homepage. Read its technical documentati
 
 ## **Step 4 — Extract information from every research paper**
 
-This is extremely important. Do not just download 30 PDFs and ask AI to summarize them.
+This is extremely important.
 
 For every paper, extract the following:
 
@@ -385,6 +385,8 @@ Which papers, experiments, and pages support these claims?
 ```
 
 If you cannot demonstrate a meaningful difference from AgentEval, revise the contribution before writing the final proposal.
+
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 
 ## **Step 7 — Finalize the research methodology**
 
